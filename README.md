@@ -18,7 +18,7 @@
 
 ## Featured projects
 
-### <a href="https://github.com/spuntik1205/tuner-desktop">tuner-desktop</a>
+### <a href="https://github.com/spuntik1205/tuner-music">Tuner Music</a>
 
 A desktop YouTube Music player written in Rust with iced
 
@@ -26,7 +26,7 @@ A desktop YouTube Music player written in Rust with iced
 <tbody>
 <tr><td align="center"><b>Stack</b></td><td align="center">Rust</td></tr>
 <tr><td align="center"><b>Stars</b></td><td align="center">0</td></tr>
-<tr><td align="center"><b>Repository</b></td><td align="center"><a href="https://github.com/spuntik1205/tuner-desktop">tuner-desktop</a></td></tr>
+<tr><td align="center"><b>Repository</b></td><td align="center"><a href="https://github.com/spuntik1205/tuner-music">Tuner Music</a></td></tr>
 </tbody>
 </table>
 
