@@ -29,6 +29,17 @@ A desktop YouTube Music player written in Rust with iced.
 </tbody>
 </table>
 
+### <a href="https://github.com/spuntik1205/trackcast">Trackcast</a>
+
+A desktop app for making dubs, alone or with friends, written in Rust with GPUI.
+
+<table>
+<tbody>
+<tr><td align="center"><b>Stack</b></td><td align="center">Rust</td></tr>
+<tr><td align="center"><b>Repository</b></td><td align="center"><a href="https://github.com/spuntik1205/trackcast">Trackcast</a></td></tr>
+</tbody>
+</table>
+
 ## Skills
 
 ### Languages
